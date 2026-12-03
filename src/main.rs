@@ -1,4 +1,4 @@
-use std::io::self;
+use std::io::{self};
 use csv::ReaderBuilder;
 use rand::seq::IndexedRandom;
 use serde::Deserialize;
